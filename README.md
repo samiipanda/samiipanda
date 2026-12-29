@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Sami 👋
 
-<!--
-**samiipanda/samiipanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Developer | BCA Student
 
-Here are some ideas to get you started:
+I enjoy turning creative ideas into interactive web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Currently learning web development
+- 🌱 Exploring HTML, CSS & JavaScript
+- 🧪 Building **THE HUMAN SCORE**
+- 🎯 Goal: Become a better developer by building real projects
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
+
+### 🚀 Featured Project
+
+**THE HUMAN SCORE**
+
+An interactive browser-based challenge featuring Reaction, Memory, Focus and Decision tests.
+
+### 📊 GitHub Activity
+
+Thanks for visiting my profile!
+
+**Keep learning. Keep building.** ⚡
