@@ -1,3 +1,5 @@
+![Sami GitHub Banner](./github-banner.png)
+
 # Hey, I'm Sami 👋
 
 ### 🚀 Aspiring Developer | BCA Student
