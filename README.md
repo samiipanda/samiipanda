@@ -1,4 +1,4 @@
-![Sami GitHub Banner](./github-banner.png)
+![Sami GitHub Banner](./Gemini_Generated_Image_b69bf1275782373b.png)
 
 # Hey, I'm Sami 👋
 
